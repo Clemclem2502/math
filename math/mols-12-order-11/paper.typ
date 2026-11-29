@@ -30,7 +30,7 @@
 #align(center)[#block(width: 85%)[
   #set par(first-line-indent: 0pt)
   #set text(size: 9.5pt)
-  *Abstract.* The existence of a projective plane of order 12, equivalently of 11 mutually orthogonal Latin squares (MOLS) of order 12, is open, and the best known lower bound is $N(12) >= 5$. We study the intermediate question of whether 6 MOLS of order 12 exist, under symmetry assumptions. An elementary sub-design argument shows that an automorphism of prime order of a transversal design $"TD"(8,12)$ which fixes every group has order 2, 3 or 11. We then determine, by an exhaustive computer search, exactly how many MOLS of order 12 can share a symmetry of order 11. Two MOLS of order 12 with an automorphism of order 11 exist, but three do not. In particular, no set of five or six MOLS of order 12 admits an automorphism of order 11. The search reduces the problem to a small quasi-difference structure over $ZZ_11$, splits it into a few dozen symmetry classes, and refutes every class with a SAT solver, using two independent encodings. The result is computer-assisted and has not been formally verified.
+  *Abstract.* The existence of a projective plane of order 12, equivalently of 11 mutually orthogonal Latin squares (MOLS) of order 12, is open, and the best known lower bound is $N(12) >= 5$. We study the intermediate question of whether 6 MOLS of order 12 exist, under symmetry assumptions. An elementary sub-design argument shows that an automorphism of prime order of a transversal design $"TD"(8,12)$ which fixes every group has order 2, 3 or 11. We then determine, by an exhaustive computer search, exactly how many MOLS of order 12 can share a symmetry of order 11. Two MOLS of order 12 with an automorphism of order 11 exist, but three do not. In particular, no set of five or six MOLS of order 12 admits an automorphism of order 11. The search reduces the problem to a small quasi-difference structure over $ZZ_11$, splits it into a few dozen symmetry classes, and refutes every class with a SAT solver, using two independent encodings. We also show by hand that no $"TD"(8,12)$ admits an automorphism of order 7, and we reduce the case of order 5 to a Latin square of order 12 orthogonal to two of its own conjugates under a permutation of cycle type $5^2 1^2$, a problem our solvers have not settled. The computational results have not been formally verified.
 ]]
 
 = Introduction
@@ -43,7 +43,7 @@ This note excludes another natural family, namely MOLS with a symmetry of order 
 
 #theorem[A set of $t$ mutually orthogonal Latin squares of order 12 whose transversal design $"TD"(t+2,12)$ admits an automorphism of order 11 exists if and only if $t <= 2$. In particular, no set of five or six MOLS of order 12 admits such an automorphism.]
 
-Combined with Corollary 4 below, every automorphism of prime order of a hypothetical $"TD"(8,12)$ has order 2 or 3, or has order 5 or 7 and moves some of the eight groups.
+Combined with Corollary 4 and Proposition 7 below, every automorphism of prime order of a hypothetical $"TD"(8,12)$ has order 2, 3 or 5. Proposition 8 reduces the case of order 5 to a single Latin square of order 12 that is orthogonal to two shifted copies of itself.
 
 Theorem 1 says nothing new about the projective plane itself, since collineations of order 11 of a plane of order 12 were already excluded. It concerns only the weaker problem $N(12) >= 6$.
 
@@ -146,13 +146,27 @@ Theorem 1 follows. Table 2 gives two MOLS of order 12 with an automorphism of or
 #text(size: 9.5pt)[Table 2. The 13 base blocks (columns) of a $"TD"(4,12)$, i.e. two MOLS of order 12, with an automorphism of order 11. Develop each column modulo 11, fixing $infinity$, and add the all-$infinity$ block.]
 ]
 
+= Automorphisms of order 7 and 5
+
+The same ideas handle automorphisms that permute the groups.
+
+#proposition[No $"TD"(8,12)$ admits an automorphism of order 7.]
+#proof[Let $g$ have order 7. If $g$ fixes every group, Corollary 4(2) gives a contradiction. Otherwise $g$ permutes the eight groups as a 7-cycle and fixes one group $G$. Label the cycled groups $G_1, dots, G_7$ so that $g(G_i) = G_(i+1)$, indices mod 7, and label their points $(i, s)$ with $s$ in a fixed 12-set so that $g(i,s) = (i+1, s)$. This is possible because $g^7 = 1$. A block fixed by $g$ has points $(i, s_i)$ with $s_(i+1) = s_i$, so $s_i$ is constant. Two fixed blocks with the same constant would share seven points, so there are at most 12 fixed blocks. On the other hand, $g$ acts on $G$ with order 1 or 7, so it fixes at least 5 points of $G$, since $12 equiv 5 med (mod 7)$. For each fixed point $x in G$, the 12 blocks through $x$ are permuted by $g$ in orbits of length 1 or 7, so at least 5 of them are fixed. Blocks through different points of $G$ are different, so there are at least 25 fixed blocks, a contradiction.]
+
+For order 5 the counting is consistent, and only a structural reduction is available.
+
+#proposition[Let $g$ be an automorphism of order 5 of a $"TD"(8,12)$. Then $g$ permutes five groups cyclically and fixes three groups $A, B, C$. On each of $A, B, C$ it acts, for suitable labels in ${0, dots, 11}$, as $sigma = (0 thin 1 thin 2 thin 3 thin 4)(5 thin 6 thin 7 thin 8 thin 9)$, fixing 10 and 11. Moreover, the design is equivalent to a Latin square $L$ of order 12 with $L(sigma u, sigma v) = sigma L(u,v)$, together with a Latin square $S$ of order 12 such that the six squares
+$ L, quad S, quad S^sigma, quad S^(sigma^2), quad S^(sigma^3), quad S^(sigma^4), quad "where" quad S^(sigma^i)(u,v) = S(sigma^(-i) u, sigma^(-i) v), $
+are mutually orthogonal. In particular $S$ is orthogonal to $S^sigma$ and to $S^(sigma^2)$.]
+#proof[By Corollary 4(2), $g$ moves some group, so it permutes the groups as one 5-cycle and fixes three. Restricted to the groups $A, B, C$, $g$ is an automorphism of a $"TD"(3,12)$. It is nontrivial there: otherwise it fixes every point of $A$ and $B$, hence every block. A point $P$ of a cycled group would then be mapped to a point $g(P)$ in a different group that lies on all 12 blocks through $P$, which is impossible. Each $f_i equiv 12 equiv 2 med (mod 5)$ is nonzero, so by Lemma 3 all three equal some $f$ with $2 f <= 12$. Hence $f = 2$, and the cycle type is $5^2 1^2$. Index the blocks by their points $(u, v)$ in $A$ and $B$. Label the cycled groups $G_0, dots, G_4$ with $g(i, s) = (i+1, s)$ as before, and let $L(u,v)$ and $S_i(u,v)$ be the points of block $(u,v)$ in $C$ and $G_i$. Since $g$ maps block $(u,v)$ to block $(sigma u, sigma v)$, we get $L(sigma u, sigma v) = sigma L(u,v)$ and $S_(i+1)(sigma u, sigma v) = S_i(u,v)$, so $S_i = S_0^(sigma^i)$. The design axioms say exactly that $L, S_0, dots, S_4$ are mutually orthogonal Latin squares. Orthogonality of $S_i$ and $S_j$ is equivalent to that of $S_0$ and $S_(j-i)$, and $S_0 perp S_3$ is equivalent to $S_0 perp S_2$.]
+
 = Status and limitations
 
 The result is computer-assisted. Unsatisfiability was established by two independent encodings for every $k$ from 5 to 8, mostly with the same solver (CaDiCaL). Two of the $k = 8$ cases were also solved with Glucose. Both encodings rely on the same normalization (Lemma 6), which is proved above and was tested on the $ZZ_7$ instances and on $ZZ_11$ with $k = 4$. No proof certificates (DRAT or LRAT) were produced or checked, and the result has not been formalized in Lean. A Lean proof would require checking a large unsatisfiability certificate in the kernel.
 
-We have not found Theorem 1 in the literature we consulted, but it may be known to specialists. Lemma 2 is classical. Lemma 3 and Corollary 4 are elementary consequences of it.
+We have not found Theorem 1 or Proposition 7 in the literature we consulted, but they may be known to specialists. Lemma 2 is classical. Lemma 3, Corollary 4 and Proposition 7 are elementary consequences of it.
 
-Natural next steps are the remaining symmetric cases for $N(12) >= 6$: automorphisms of order 5 or 7 that permute the groups, and automorphisms of order 2 or 3. Theorem 1 settles the order-11 case completely, and shows that this symmetry is far too strong for the question $N(12) >= 6$.
+The main open step in this direction is the order-5 problem of Proposition 8: is there a Latin square $S$ of order 12, together with a $sigma$-invariant Latin square $L$, such that $L, S, S^sigma, dots, S^(sigma^4)$ are mutually orthogonal? Several SAT formulations of it, validated on the affine plane of order 11, ran for more than two hours on four cores without an answer. After that come automorphisms of order 2 and 3. Theorem 1 settles the order-11 case completely, and shows that this symmetry is far too strong for the question $N(12) >= 6$.
 
 *Acknowledgement.* The computations and a first draft of this note were produced with the help of Claude, an AI system by Anthropic. All code and logs are published alongside this note.
 

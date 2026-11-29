@@ -11,6 +11,8 @@ Part of the investigation of the projective plane of order 12 (Erdős Problem 72
 - `code/example_two_mols_base_blocks.txt`: two MOLS of order 12 with an automorphism of order 11
 - `logs/all_runs.txt`: output of all 164 solver runs (all UNSAT)
 
+Also in the paper, proved by hand: no 6 MOLS of order 12 have a symmetry of order 7, so every symmetry of prime order of 6 MOLS(12) has order 2, 3 or 5. The order-5 case is reduced to one Latin square orthogonal to two shifted copies of itself (`code/order5_search.py`), which is still unresolved.
+
 Not formally verified. There is no Lean proof, and no DRAT or LRAT certificates were checked.
 
 Reproduce one case: `python3 code/encoding_a.py 11 5 1,2,3,4,5,6,7`
