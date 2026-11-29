@@ -1,0 +1,492 @@
+== k5_encA_1,2,3,4,5,6,10.log
+CASE=[1, 2, 3, 4, 5, 6, 10] Q=11 K=5 F=8 vars=1870 clauses=36697
+UNSAT 170.4s
+== k5_encA_1,2,3,4,5,6,7.log
+CASE=[1, 2, 3, 4, 5, 6, 7] Q=11 K=5 F=8 vars=1870 clauses=36697
+UNSAT 190.8s
+== k5_encA_1,2,3,4,5,6,8.log
+CASE=[1, 2, 3, 4, 5, 6, 8] Q=11 K=5 F=8 vars=1870 clauses=36697
+UNSAT 198.2s
+== k5_encA_1,2,3,4,5,6,9.log
+CASE=[1, 2, 3, 4, 5, 6, 9] Q=11 K=5 F=8 vars=1870 clauses=36697
+UNSAT 153.1s
+== k5_encA_1,2,3,4,5,7,10.log
+CASE=[1, 2, 3, 4, 5, 7, 10] Q=11 K=5 F=8 vars=1870 clauses=36697
+UNSAT 164.4s
+== k5_encA_1,2,3,4,5,7,8.log
+CASE=[1, 2, 3, 4, 5, 7, 8] Q=11 K=5 F=8 vars=1870 clauses=36697
+UNSAT 150.1s
+== k5_encA_1,2,3,4,5,7,9.log
+CASE=[1, 2, 3, 4, 5, 7, 9] Q=11 K=5 F=8 vars=1870 clauses=36697
+UNSAT 162.5s
+== k5_encA_1,2,3,4,5,8,10.log
+CASE=[1, 2, 3, 4, 5, 8, 10] Q=11 K=5 F=8 vars=1870 clauses=36697
+UNSAT 188.9s
+== k5_encA_1,2,3,4,7,8,10.log
+CASE=[1, 2, 3, 4, 7, 8, 10] Q=11 K=5 F=8 vars=1870 clauses=36697
+UNSAT 181.1s
+== k5_encA_1,2,3,4,7,8,9.log
+CASE=[1, 2, 3, 4, 7, 8, 9] Q=11 K=5 F=8 vars=1870 clauses=36697
+UNSAT 170.3s
+== k5_encA_1,2,3,4,7,9,10.log
+CASE=[1, 2, 3, 4, 7, 9, 10] Q=11 K=5 F=8 vars=1870 clauses=36697
+UNSAT 173.5s
+== k5_encA_1,2,3,4,8,9,10.log
+CASE=[1, 2, 3, 4, 8, 9, 10] Q=11 K=5 F=8 vars=1870 clauses=36697
+UNSAT 164.4s
+== k5_encB_1,2,3,4,5,6,10.log
+ALT CASE=[1, 2, 3, 4, 5, 6, 10] Q=11 K=5 vars=660 clauses=735439
+UNSAT 180.8s
+== k5_encB_1,2,3,4,5,6,7.log
+ALT CASE=[1, 2, 3, 4, 5, 6, 7] Q=11 K=5 vars=660 clauses=735439
+UNSAT 194.4s
+== k5_encB_1,2,3,4,5,6,8.log
+ALT CASE=[1, 2, 3, 4, 5, 6, 8] Q=11 K=5 vars=660 clauses=735439
+UNSAT 273.3s
+== k5_encB_1,2,3,4,5,6,9.log
+ALT CASE=[1, 2, 3, 4, 5, 6, 9] Q=11 K=5 vars=660 clauses=735439
+UNSAT 165.7s
+== k5_encB_1,2,3,4,5,7,10.log
+ALT CASE=[1, 2, 3, 4, 5, 7, 10] Q=11 K=5 vars=660 clauses=735439
+UNSAT 283.8s
+== k5_encB_1,2,3,4,5,7,8.log
+ALT CASE=[1, 2, 3, 4, 5, 7, 8] Q=11 K=5 vars=660 clauses=735439
+UNSAT 165.1s
+== k5_encB_1,2,3,4,5,7,9.log
+ALT CASE=[1, 2, 3, 4, 5, 7, 9] Q=11 K=5 vars=660 clauses=735439
+UNSAT 164.9s
+== k5_encB_1,2,3,4,5,8,10.log
+ALT CASE=[1, 2, 3, 4, 5, 8, 10] Q=11 K=5 vars=660 clauses=735439
+UNSAT 169.9s
+== k5_encB_1,2,3,4,7,8,10.log
+ALT CASE=[1, 2, 3, 4, 7, 8, 10] Q=11 K=5 vars=660 clauses=735439
+UNSAT 199.0s
+== k5_encB_1,2,3,4,7,8,9.log
+ALT CASE=[1, 2, 3, 4, 7, 8, 9] Q=11 K=5 vars=660 clauses=735439
+UNSAT 149.9s
+== k5_encB_1,2,3,4,7,9,10.log
+ALT CASE=[1, 2, 3, 4, 7, 9, 10] Q=11 K=5 vars=660 clauses=735439
+UNSAT 185.7s
+== k5_encB_1,2,3,4,8,9,10.log
+ALT CASE=[1, 2, 3, 4, 8, 9, 10] Q=11 K=5 vars=660 clauses=735439
+UNSAT 166.4s
+== k6_encA_1,2,3,4,5,10.log
+CASE=[1, 2, 3, 4, 5, 10] Q=11 K=6 F=7 vars=2607 clauses=53760
+UNSAT 165.8s
+== k6_encA_1,2,3,4,5,6.log
+CASE=[1, 2, 3, 4, 5, 6] Q=11 K=6 F=7 vars=2607 clauses=53760
+UNSAT 178.5s
+== k6_encA_1,2,3,4,5,7.log
+CASE=[1, 2, 3, 4, 5, 7] Q=11 K=6 F=7 vars=2607 clauses=53760
+UNSAT 162.2s
+== k6_encA_1,2,3,4,5,8.log
+CASE=[1, 2, 3, 4, 5, 8] Q=11 K=6 F=7 vars=2607 clauses=53760
+UNSAT 207.8s
+== k6_encA_1,2,3,4,5,9.log
+CASE=[1, 2, 3, 4, 5, 9] Q=11 K=6 F=7 vars=2607 clauses=53760
+UNSAT 183.6s
+== k6_encA_1,2,3,4,6,10.log
+CASE=[1, 2, 3, 4, 6, 10] Q=11 K=6 F=7 vars=2607 clauses=53760
+UNSAT 216.5s
+== k6_encA_1,2,3,4,6,7.log
+CASE=[1, 2, 3, 4, 6, 7] Q=11 K=6 F=7 vars=2607 clauses=53760
+UNSAT 153.4s
+== k6_encA_1,2,3,4,7,10.log
+CASE=[1, 2, 3, 4, 7, 10] Q=11 K=6 F=7 vars=2607 clauses=53760
+UNSAT 164.4s
+== k6_encA_1,2,3,4,7,8.log
+CASE=[1, 2, 3, 4, 7, 8] Q=11 K=6 F=7 vars=2607 clauses=53760
+UNSAT 202.8s
+== k6_encA_1,2,3,4,7,9.log
+CASE=[1, 2, 3, 4, 7, 9] Q=11 K=6 F=7 vars=2607 clauses=53760
+UNSAT 161.4s
+== k6_encA_1,2,3,4,8,10.log
+CASE=[1, 2, 3, 4, 8, 10] Q=11 K=6 F=7 vars=2607 clauses=53760
+UNSAT 167.1s
+== k6_encA_1,2,3,4,8,9.log
+CASE=[1, 2, 3, 4, 8, 9] Q=11 K=6 F=7 vars=2607 clauses=53760
+UNSAT 213.7s
+== k6_encA_1,2,3,4,9,10.log
+CASE=[1, 2, 3, 4, 9, 10] Q=11 K=6 F=7 vars=2607 clauses=53760
+UNSAT 210.7s
+== k6_encA_1,2,3,5,6,10.log
+CASE=[1, 2, 3, 5, 6, 10] Q=11 K=6 F=7 vars=2607 clauses=53760
+UNSAT 162.5s
+== k6_encA_1,2,3,5,6,8.log
+CASE=[1, 2, 3, 5, 6, 8] Q=11 K=6 F=7 vars=2607 clauses=53760
+UNSAT 171.4s
+== k6_encA_1,2,3,5,7,8.log
+CASE=[1, 2, 3, 5, 7, 8] Q=11 K=6 F=7 vars=2607 clauses=53760
+UNSAT 209.0s
+== k6_encA_1,2,3,5,8,9.log
+CASE=[1, 2, 3, 5, 8, 9] Q=11 K=6 F=7 vars=2607 clauses=53760
+UNSAT 172.5s
+== k6_encA_1,2,3,5,9,10.log
+CASE=[1, 2, 3, 5, 9, 10] Q=11 K=6 F=7 vars=2607 clauses=53760
+UNSAT 167.2s
+== k6_encA_1,2,3,6,8,10.log
+CASE=[1, 2, 3, 6, 8, 10] Q=11 K=6 F=7 vars=2607 clauses=53760
+UNSAT 191.1s
+== k6_encA_1,2,3,7,8,9.log
+CASE=[1, 2, 3, 7, 8, 9] Q=11 K=6 F=7 vars=2607 clauses=53760
+UNSAT 173.7s
+== k6_encA_1,2,3,8,9,10.log
+CASE=[1, 2, 3, 8, 9, 10] Q=11 K=6 F=7 vars=2607 clauses=53760
+UNSAT 195.2s
+== k6_encA_1,2,4,7,9,10.log
+CASE=[1, 2, 4, 7, 9, 10] Q=11 K=6 F=7 vars=2607 clauses=53760
+UNSAT 181.0s
+== k6_encB_1,2,3,4,5,10.log
+ALT CASE=[1, 2, 3, 4, 5, 10] Q=11 K=6 vars=792 clauses=1102137
+UNSAT 152.0s
+== k6_encB_1,2,3,4,5,6.log
+ALT CASE=[1, 2, 3, 4, 5, 6] Q=11 K=6 vars=792 clauses=1102137
+UNSAT 152.2s
+== k6_encB_1,2,3,4,5,7.log
+ALT CASE=[1, 2, 3, 4, 5, 7] Q=11 K=6 vars=792 clauses=1102137
+UNSAT 152.5s
+== k6_encB_1,2,3,4,5,8.log
+ALT CASE=[1, 2, 3, 4, 5, 8] Q=11 K=6 vars=792 clauses=1102137
+UNSAT 190.3s
+== k6_encB_1,2,3,4,5,9.log
+ALT CASE=[1, 2, 3, 4, 5, 9] Q=11 K=6 vars=792 clauses=1102137
+UNSAT 187.2s
+== k6_encB_1,2,3,4,6,10.log
+ALT CASE=[1, 2, 3, 4, 6, 10] Q=11 K=6 vars=792 clauses=1102137
+UNSAT 151.6s
+== k6_encB_1,2,3,4,6,7.log
+ALT CASE=[1, 2, 3, 4, 6, 7] Q=11 K=6 vars=792 clauses=1102137
+UNSAT 192.8s
+== k6_encB_1,2,3,4,7,10.log
+ALT CASE=[1, 2, 3, 4, 7, 10] Q=11 K=6 vars=792 clauses=1102137
+UNSAT 177.1s
+== k6_encB_1,2,3,4,7,8.log
+ALT CASE=[1, 2, 3, 4, 7, 8] Q=11 K=6 vars=792 clauses=1102137
+UNSAT 161.4s
+== k6_encB_1,2,3,4,7,9.log
+ALT CASE=[1, 2, 3, 4, 7, 9] Q=11 K=6 vars=792 clauses=1102137
+UNSAT 160.9s
+== k6_encB_1,2,3,4,8,10.log
+ALT CASE=[1, 2, 3, 4, 8, 10] Q=11 K=6 vars=792 clauses=1102137
+UNSAT 279.8s
+== k6_encB_1,2,3,4,8,9.log
+ALT CASE=[1, 2, 3, 4, 8, 9] Q=11 K=6 vars=792 clauses=1102137
+UNSAT 208.2s
+== k6_encB_1,2,3,4,9,10.log
+ALT CASE=[1, 2, 3, 4, 9, 10] Q=11 K=6 vars=792 clauses=1102137
+UNSAT 167.4s
+== k6_encB_1,2,3,5,6,10.log
+ALT CASE=[1, 2, 3, 5, 6, 10] Q=11 K=6 vars=792 clauses=1102137
+UNSAT 162.8s
+== k6_encB_1,2,3,5,6,8.log
+ALT CASE=[1, 2, 3, 5, 6, 8] Q=11 K=6 vars=792 clauses=1102137
+UNSAT 171.9s
+== k6_encB_1,2,3,5,7,8.log
+ALT CASE=[1, 2, 3, 5, 7, 8] Q=11 K=6 vars=792 clauses=1102137
+UNSAT 172.4s
+== k6_encB_1,2,3,5,8,9.log
+ALT CASE=[1, 2, 3, 5, 8, 9] Q=11 K=6 vars=792 clauses=1102137
+UNSAT 166.3s
+== k6_encB_1,2,3,5,9,10.log
+ALT CASE=[1, 2, 3, 5, 9, 10] Q=11 K=6 vars=792 clauses=1102137
+UNSAT 170.5s
+== k6_encB_1,2,3,6,8,10.log
+ALT CASE=[1, 2, 3, 6, 8, 10] Q=11 K=6 vars=792 clauses=1102137
+UNSAT 149.0s
+== k6_encB_1,2,3,7,8,9.log
+ALT CASE=[1, 2, 3, 7, 8, 9] Q=11 K=6 vars=792 clauses=1102137
+UNSAT 159.9s
+== k6_encB_1,2,3,8,9,10.log
+ALT CASE=[1, 2, 3, 8, 9, 10] Q=11 K=6 vars=792 clauses=1102137
+UNSAT 204.2s
+== k6_encB_1,2,4,7,9,10.log
+ALT CASE=[1, 2, 4, 7, 9, 10] Q=11 K=6 vars=792 clauses=1102137
+UNSAT 172.9s
+== k7_encA_1,2,3,4,10.log
+CASE=[1, 2, 3, 4, 10] Q=11 K=7 F=6 vars=3465 clauses=74101
+UNSAT 204.3s
+== k7_encA_1,2,3,4,5.log
+CASE=[1, 2, 3, 4, 5] Q=11 K=7 F=6 vars=3465 clauses=74101
+UNSAT 207.0s
+== k7_encA_1,2,3,4,6.log
+CASE=[1, 2, 3, 4, 6] Q=11 K=7 F=6 vars=3465 clauses=74101
+UNSAT 180.6s
+== k7_encA_1,2,3,4,7.log
+CASE=[1, 2, 3, 4, 7] Q=11 K=7 F=6 vars=3465 clauses=74101
+UNSAT 225.7s
+== k7_encA_1,2,3,4,8.log
+CASE=[1, 2, 3, 4, 8] Q=11 K=7 F=6 vars=3465 clauses=74101
+UNSAT 225.8s
+== k7_encA_1,2,3,4,9.log
+CASE=[1, 2, 3, 4, 9] Q=11 K=7 F=6 vars=3465 clauses=74101
+UNSAT 236.8s
+== k7_encA_1,2,3,5,10.log
+CASE=[1, 2, 3, 5, 10] Q=11 K=7 F=6 vars=3465 clauses=74101
+UNSAT 225.8s
+== k7_encA_1,2,3,5,6.log
+CASE=[1, 2, 3, 5, 6] Q=11 K=7 F=6 vars=3465 clauses=74101
+UNSAT 207.6s
+== k7_encA_1,2,3,5,7.log
+CASE=[1, 2, 3, 5, 7] Q=11 K=7 F=6 vars=3465 clauses=74101
+UNSAT 209.0s
+== k7_encA_1,2,3,5,8.log
+CASE=[1, 2, 3, 5, 8] Q=11 K=7 F=6 vars=3465 clauses=74101
+UNSAT 222.6s
+== k7_encA_1,2,3,5,9.log
+CASE=[1, 2, 3, 5, 9] Q=11 K=7 F=6 vars=3465 clauses=74101
+UNSAT 190.6s
+== k7_encA_1,2,3,6,10.log
+CASE=[1, 2, 3, 6, 10] Q=11 K=7 F=6 vars=3465 clauses=74101
+UNSAT 171.8s
+== k7_encA_1,2,3,6,8.log
+CASE=[1, 2, 3, 6, 8] Q=11 K=7 F=6 vars=3465 clauses=74101
+UNSAT 185.2s
+== k7_encA_1,2,3,7,8.log
+CASE=[1, 2, 3, 7, 8] Q=11 K=7 F=6 vars=3465 clauses=74101
+UNSAT 173.5s
+== k7_encA_1,2,3,7,9.log
+CASE=[1, 2, 3, 7, 9] Q=11 K=7 F=6 vars=3465 clauses=74101
+UNSAT 241.3s
+== k7_encA_1,2,3,8,10.log
+CASE=[1, 2, 3, 8, 10] Q=11 K=7 F=6 vars=3465 clauses=74101
+UNSAT 195.3s
+== k7_encA_1,2,3,8,9.log
+CASE=[1, 2, 3, 8, 9] Q=11 K=7 F=6 vars=3465 clauses=74101
+UNSAT 208.6s
+== k7_encA_1,2,3,9,10.log
+CASE=[1, 2, 3, 9, 10] Q=11 K=7 F=6 vars=3465 clauses=74101
+UNSAT 187.9s
+== k7_encA_1,2,4,5,7.log
+CASE=[1, 2, 4, 5, 7] Q=11 K=7 F=6 vars=3465 clauses=74101
+UNSAT 223.5s
+== k7_encA_1,2,4,5,9.log
+CASE=[1, 2, 4, 5, 9] Q=11 K=7 F=6 vars=3465 clauses=74101
+UNSAT 182.1s
+== k7_encA_1,2,4,7,10.log
+CASE=[1, 2, 4, 7, 10] Q=11 K=7 F=6 vars=3465 clauses=74101
+UNSAT 240.5s
+== k7_encA_1,2,4,7,9.log
+CASE=[1, 2, 4, 7, 9] Q=11 K=7 F=6 vars=3465 clauses=74101
+UNSAT 181.9s
+== k7_encA_1,2,4,9,10.log
+CASE=[1, 2, 4, 9, 10] Q=11 K=7 F=6 vars=3465 clauses=74101
+UNSAT 177.4s
+== k7_encA_1,2,5,7,10.log
+CASE=[1, 2, 5, 7, 10] Q=11 K=7 F=6 vars=3465 clauses=74101
+UNSAT 249.5s
+== k7_encA_1,2,7,8,10.log
+CASE=[1, 2, 7, 8, 10] Q=11 K=7 F=6 vars=3465 clauses=74101
+UNSAT 204.8s
+== k7_encA_1,3,4,5,9.log
+CASE=[1, 3, 4, 5, 9] Q=11 K=7 F=6 vars=3465 clauses=74101
+UNSAT 199.5s
+== k7_encB_1,2,3,4,10.log
+ALT CASE=[1, 2, 3, 4, 10] Q=11 K=7 vars=924 clauses=1542040
+UNSAT 183.5s
+== k7_encB_1,2,3,4,5.log
+ALT CASE=[1, 2, 3, 4, 5] Q=11 K=7 vars=924 clauses=1542040
+UNSAT 183.4s
+== k7_encB_1,2,3,4,6.log
+ALT CASE=[1, 2, 3, 4, 6] Q=11 K=7 vars=924 clauses=1542040
+UNSAT 231.5s
+== k7_encB_1,2,3,4,7.log
+ALT CASE=[1, 2, 3, 4, 7] Q=11 K=7 vars=924 clauses=1542040
+UNSAT 189.7s
+== k7_encB_1,2,3,4,8.log
+ALT CASE=[1, 2, 3, 4, 8] Q=11 K=7 vars=924 clauses=1542040
+UNSAT 196.5s
+== k7_encB_1,2,3,4,9.log
+ALT CASE=[1, 2, 3, 4, 9] Q=11 K=7 vars=924 clauses=1542040
+UNSAT 190.4s
+== k7_encB_1,2,3,5,10.log
+ALT CASE=[1, 2, 3, 5, 10] Q=11 K=7 vars=924 clauses=1542040
+UNSAT 179.0s
+== k7_encB_1,2,3,5,6.log
+ALT CASE=[1, 2, 3, 5, 6] Q=11 K=7 vars=924 clauses=1542040
+UNSAT 194.1s
+== k7_encB_1,2,3,5,7.log
+ALT CASE=[1, 2, 3, 5, 7] Q=11 K=7 vars=924 clauses=1542040
+UNSAT 166.6s
+== k7_encB_1,2,3,5,8.log
+ALT CASE=[1, 2, 3, 5, 8] Q=11 K=7 vars=924 clauses=1542040
+UNSAT 170.8s
+== k7_encB_1,2,3,5,9.log
+ALT CASE=[1, 2, 3, 5, 9] Q=11 K=7 vars=924 clauses=1542040
+UNSAT 172.0s
+== k7_encB_1,2,3,6,10.log
+ALT CASE=[1, 2, 3, 6, 10] Q=11 K=7 vars=924 clauses=1542040
+UNSAT 224.5s
+== k7_encB_1,2,3,6,8.log
+ALT CASE=[1, 2, 3, 6, 8] Q=11 K=7 vars=924 clauses=1542040
+UNSAT 210.7s
+== k7_encB_1,2,3,7,8.log
+ALT CASE=[1, 2, 3, 7, 8] Q=11 K=7 vars=924 clauses=1542040
+UNSAT 197.0s
+== k7_encB_1,2,3,7,9.log
+ALT CASE=[1, 2, 3, 7, 9] Q=11 K=7 vars=924 clauses=1542040
+UNSAT 171.6s
+== k7_encB_1,2,3,8,10.log
+ALT CASE=[1, 2, 3, 8, 10] Q=11 K=7 vars=924 clauses=1542040
+UNSAT 200.7s
+== k7_encB_1,2,3,8,9.log
+ALT CASE=[1, 2, 3, 8, 9] Q=11 K=7 vars=924 clauses=1542040
+UNSAT 200.4s
+== k7_encB_1,2,3,9,10.log
+ALT CASE=[1, 2, 3, 9, 10] Q=11 K=7 vars=924 clauses=1542040
+UNSAT 168.2s
+== k7_encB_1,2,4,5,7.log
+ALT CASE=[1, 2, 4, 5, 7] Q=11 K=7 vars=924 clauses=1542040
+UNSAT 224.5s
+== k7_encB_1,2,4,5,9.log
+ALT CASE=[1, 2, 4, 5, 9] Q=11 K=7 vars=924 clauses=1542040
+UNSAT 240.9s
+== k7_encB_1,2,4,7,10.log
+ALT CASE=[1, 2, 4, 7, 10] Q=11 K=7 vars=924 clauses=1542040
+UNSAT 217.2s
+== k7_encB_1,2,4,7,9.log
+ALT CASE=[1, 2, 4, 7, 9] Q=11 K=7 vars=924 clauses=1542040
+UNSAT 184.7s
+== k7_encB_1,2,4,9,10.log
+ALT CASE=[1, 2, 4, 9, 10] Q=11 K=7 vars=924 clauses=1542040
+UNSAT 215.1s
+== k7_encB_1,2,5,7,10.log
+ALT CASE=[1, 2, 5, 7, 10] Q=11 K=7 vars=924 clauses=1542040
+UNSAT 176.5s
+== k7_encB_1,2,7,8,10.log
+ALT CASE=[1, 2, 7, 8, 10] Q=11 K=7 vars=924 clauses=1542040
+UNSAT 259.9s
+== k7_encB_1,3,4,5,9.log
+ALT CASE=[1, 3, 4, 5, 9] Q=11 K=7 vars=924 clauses=1542040
+UNSAT 209.4s
+== k8_encA_1,2,3,10.log
+CASE=[1, 2, 3, 10] Q=11 K=8 F=5 vars=4444 clauses=97720
+UNSAT 180.9s
+== k8_encA_1,2,3,4.log
+CASE=[1, 2, 3, 4] Q=11 K=8 F=5 vars=4444 clauses=97720
+UNSAT 237.5s
+== k8_encA_1,2,3,5.log
+CASE=[1, 2, 3, 5] Q=11 K=8 F=5 vars=4444 clauses=97720
+UNSAT 210.1s
+== k8_encA_1,2,3,6.log
+CASE=[1, 2, 3, 6] Q=11 K=8 F=5 vars=4444 clauses=97720
+UNSAT 205.0s
+== k8_encA_1,2,3,7.log
+CASE=[1, 2, 3, 7] Q=11 K=8 F=5 vars=4444 clauses=97720
+UNSAT 175.9s
+== k8_encA_1,2,3,8.log
+CASE=[1, 2, 3, 8] Q=11 K=8 F=5 vars=4444 clauses=97720
+UNSAT 193.2s
+== k8_encA_1,2,3,9.log
+CASE=[1, 2, 3, 9] Q=11 K=8 F=5 vars=4444 clauses=97720
+UNSAT 212.2s
+== k8_encA_1,2,4,10.log
+CASE=[1, 2, 4, 10] Q=11 K=8 F=5 vars=4444 clauses=97720
+UNSAT 191.9s
+== k8_encA_1,2,4,5.log
+CASE=[1, 2, 4, 5] Q=11 K=8 F=5 vars=4444 clauses=97720
+UNSAT 200.0s
+== k8_encA_1,2,4,7.log
+CASE=[1, 2, 4, 7] Q=11 K=8 F=5 vars=4444 clauses=97720
+UNSAT 170.4s
+== k8_encA_1,2,4,9.log
+CASE=[1, 2, 4, 9] Q=11 K=8 F=5 vars=4444 clauses=97720
+UNSAT 284.5s
+== k8_encA_1,2,5,10.log
+CASE=[1, 2, 5, 10] Q=11 K=8 F=5 vars=4444 clauses=97720
+UNSAT 171.6s
+== k8_encA_1,2,5,7.log
+CASE=[1, 2, 5, 7] Q=11 K=8 F=5 vars=4444 clauses=97720
+UNSAT 232.6s
+== k8_encA_1,2,5,9.log
+CASE=[1, 2, 5, 9] Q=11 K=8 F=5 vars=4444 clauses=97720
+UNSAT 230.6s
+== k8_encA_1,2,7,10.log
+CASE=[1, 2, 7, 10] Q=11 K=8 F=5 vars=4444 clauses=97720
+UNSAT 266.3s
+== k8_encA_1,2,7,8.log
+CASE=[1, 2, 7, 8] Q=11 K=8 F=5 vars=4444 clauses=97720
+UNSAT 236.7s
+== k8_encA_1,2,8,10.log
+CASE=[1, 2, 8, 10] Q=11 K=8 F=5 vars=4444 clauses=97720
+UNSAT 196.2s
+== k8_encA_1,2,8,9.log
+CASE=[1, 2, 8, 9] Q=11 K=8 F=5 vars=4444 clauses=97720
+UNSAT 160.8s
+== k8_encA_1,2,9,10.log
+CASE=[1, 2, 9, 10] Q=11 K=8 F=5 vars=4444 clauses=97720
+UNSAT 202.4s
+== k8_encA_1,3,4,10.log
+CASE=[1, 3, 4, 10] Q=11 K=8 F=5 vars=4444 clauses=97720
+UNSAT 233.7s
+== k8_encA_1,3,4,5.log
+CASE=[1, 3, 4, 5] Q=11 K=8 F=5 vars=4444 clauses=97720
+UNSAT 176.8s
+== k8_encA_1,3,8,10.log
+CASE=[1, 3, 8, 10] Q=11 K=8 F=5 vars=4444 clauses=97720
+UNSAT 276.8s
+== k8_encB_cadical_1,2,3,10.log
+ALT CASE=[1, 2, 3, 10] Q=11 K=8 vars=1056 clauses=2055148
+UNSAT 250.7s
+== k8_encB_cadical_1,2,3,6.log
+ALT CASE=[1, 2, 3, 6] Q=11 K=8 vars=1056 clauses=2055148
+UNSAT 223.5s
+== k8_encB_cadical_1,2,3,7.log
+ALT CASE=[1, 2, 3, 7] Q=11 K=8 vars=1056 clauses=2055148
+UNSAT 199.7s
+== k8_encB_cadical_1,2,3,8.log
+ALT CASE=[1, 2, 3, 8] Q=11 K=8 vars=1056 clauses=2055148
+UNSAT 186.0s
+== k8_encB_cadical_1,2,3,9.log
+ALT CASE=[1, 2, 3, 9] Q=11 K=8 vars=1056 clauses=2055148
+UNSAT 225.8s
+== k8_encB_cadical_1,2,4,10.log
+ALT CASE=[1, 2, 4, 10] Q=11 K=8 vars=1056 clauses=2055148
+UNSAT 247.0s
+== k8_encB_cadical_1,2,4,5.log
+ALT CASE=[1, 2, 4, 5] Q=11 K=8 vars=1056 clauses=2055148
+UNSAT 188.5s
+== k8_encB_cadical_1,2,4,7.log
+ALT CASE=[1, 2, 4, 7] Q=11 K=8 vars=1056 clauses=2055148
+UNSAT 180.1s
+== k8_encB_cadical_1,2,4,9.log
+ALT CASE=[1, 2, 4, 9] Q=11 K=8 vars=1056 clauses=2055148
+UNSAT 205.5s
+== k8_encB_cadical_1,2,5,10.log
+ALT CASE=[1, 2, 5, 10] Q=11 K=8 vars=1056 clauses=2055148
+UNSAT 269.0s
+== k8_encB_cadical_1,2,5,7.log
+ALT CASE=[1, 2, 5, 7] Q=11 K=8 vars=1056 clauses=2055148
+UNSAT 256.8s
+== k8_encB_cadical_1,2,5,9.log
+ALT CASE=[1, 2, 5, 9] Q=11 K=8 vars=1056 clauses=2055148
+UNSAT 206.4s
+== k8_encB_cadical_1,2,7,10.log
+ALT CASE=[1, 2, 7, 10] Q=11 K=8 vars=1056 clauses=2055148
+UNSAT 217.4s
+== k8_encB_cadical_1,2,7,8.log
+ALT CASE=[1, 2, 7, 8] Q=11 K=8 vars=1056 clauses=2055148
+UNSAT 234.4s
+== k8_encB_cadical_1,2,8,10.log
+ALT CASE=[1, 2, 8, 10] Q=11 K=8 vars=1056 clauses=2055148
+UNSAT 195.5s
+== k8_encB_cadical_1,2,8,9.log
+ALT CASE=[1, 2, 8, 9] Q=11 K=8 vars=1056 clauses=2055148
+UNSAT 282.2s
+== k8_encB_cadical_1,2,9,10.log
+ALT CASE=[1, 2, 9, 10] Q=11 K=8 vars=1056 clauses=2055148
+UNSAT 224.3s
+== k8_encB_cadical_1,3,4,10.log
+ALT CASE=[1, 3, 4, 10] Q=11 K=8 vars=1056 clauses=2055148
+UNSAT 206.9s
+== k8_encB_cadical_1,3,4,5.log
+ALT CASE=[1, 3, 4, 5] Q=11 K=8 vars=1056 clauses=2055148
+UNSAT 188.5s
+== k8_encB_cadical_1,3,8,10.log
+ALT CASE=[1, 3, 8, 10] Q=11 K=8 vars=1056 clauses=2055148
+UNSAT 203.6s
+== k8_encB_glucose_1,2,3,4.log
+ALT CASE=[1, 2, 3, 4] Q=11 K=8 vars=1056 clauses=2055148
+UNSAT 2301.4s
+== k8_encB_glucose_1,2,3,5.log
+ALT CASE=[1, 2, 3, 5] Q=11 K=8 vars=1056 clauses=2055148
+UNSAT 1976.7s
