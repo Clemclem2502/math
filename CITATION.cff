@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use these results or this code, please cite it as below."
+title: "Open Problems: Research and Verified Results"
+abstract: "Partial results on open problems. Currently: symmetries of mutually orthogonal Latin squares of order 12, towards the projective plane of order 12."
+authors:
+  - given-names: "Clément"
+repository-code: "https://github.com/Clemclem2502/math"
+license: MIT
+date-released: "2026-11-29"
+keywords:
+  - "projective plane of order 12"
+  - "mutually orthogonal Latin squares"
+  - "transversal designs"
+  - "automorphisms"
+  - "SAT"
