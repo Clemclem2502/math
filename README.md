@@ -8,7 +8,6 @@ Proofs of math problems, one folder per problem under `math/`. Each folder holds
 | Problem | Status |
 |---|---|
 | [MOLS of order 12 with a symmetry of order 11](math/mols-12-order-11) | Computer-assisted: at most 2 MOLS of order 12 share an automorphism of order 11. Side result on the open order-12 plane problem. |
-| [Erdős 101](math/erdos-101) | Open problem. Proved here: the easy O(n²) bound (at most n²/12 four-point lines). |
 
 ## Checking a Lean file
 
