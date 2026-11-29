@@ -18,13 +18,15 @@ A plane of order 12 is the same as 11 mutually orthogonal Latin squares (MOLS) o
 | Theorem 1 | An automorphism of prime order p of a TD(8,12) has p ∈ {2, 3, 5, 11} | By hand | ✅ `prime_order` |
 | Theorem 1(1) | p = 5: exactly 3 fixed groups, 2 fixed points in each, 4 fixed blocks | By hand | ✅ `order_five`, `order_five_fixedBlocks` |
 | Theorem 1(2) | p = 11: every group fixed, 1 fixed point in each, 1 fixed block | By hand | ✅ `order_eleven`, `order_eleven_fixedBlocks` |
-| Proposition 7 | p = 11 is equivalent to a quasi-difference structure over Z₁₁ | By hand | not formalized |
-| Proposition 8 | p = 5 is equivalent to Latin squares L, S with L(σu,σv) = σL(u,v) and S orthogonal to L, S^σ, S^σ² | By hand | not formalized |
+| Theorem 2 | The full automorphism group has order 2^a 3^b 5^c 11^d with c, d ≤ 1 | By hand: Theorem 1 + Sylow | ✅ `prime_dvd_card_autGroup`, `not_dvd_card_autGroup_25`, `not_dvd_card_autGroup_121` |
+| Theorem 2 | An automorphism of order 11 commutes with none of order 3 or 5, so none has order 33 or 55 | By hand | ✅ `eq_one_of_commute_order_eleven`, `orderOf_ne_33`, `orderOf_ne_55` |
+| Proposition 13 | p = 11 is equivalent to a quasi-difference structure over Z₁₁ | By hand | not formalized |
+| Proposition 14 | p = 5 is equivalent to Latin squares L, S with L(σu,σv) = σL(u,v) and S orthogonal to L, S^σ, S^σ² | By hand | not formalized |
 
 ## Open
 
-- **Order 11.** Can condition (D) of Proposition 7 be satisfied?
-- **Order 5.** Do the squares L and S of Proposition 8 exist?
+- **Order 11.** Can condition (D) of Proposition 13 be satisfied?
+- **Order 5.** Do the squares L and S of Proposition 14 exist?
 - **Orders 2 and 3.** The congruences give much less here.
 
 ## Files
@@ -33,6 +35,7 @@ A plane of order 12 is the same as 11 mutually orthogonal Latin squares (MOLS) o
 |---|---|
 | `paper/main.pdf`, `paper/main.typ` | The paper and its Typst source |
 | `lean/TD812.lean` | Lean 4 formalization of Theorem 1 (definitions of transversal designs and automorphisms from scratch, on top of Mathlib) |
+| `lean/AutGroup.lean` | Lean 4 formalization of Theorem 2 (the automorphism group) |
 | `lean/lakefile.toml`, `lean/lake-manifest.json`, `lean/lean-toolchain` | Lake project pinned to Lean 4.33.1 and Mathlib `0df444a` |
 | [AUDIT.md](AUDIT.md) | What has been checked, and what has not |
 
