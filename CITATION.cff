@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use these results or this code, please cite it as below."
 title: "Open Problems: Research and Verified Results"
-abstract: "Partial results on open problems. Currently: symmetries of mutually orthogonal Latin squares of order 12, towards the projective plane of order 12."
+abstract: "Partial results on open problems, proved by hand and formally verified in Lean 4. Currently: automorphisms of prime order of six mutually orthogonal Latin squares of order 12, towards the projective plane of order 12."
 authors:
   - given-names: "Clément"
 repository-code: "https://github.com/Clemclem2502/math"
@@ -12,4 +12,5 @@ keywords:
   - "mutually orthogonal Latin squares"
   - "transversal designs"
   - "automorphisms"
-  - "SAT"
+  - "Lean 4"
+  - "formal verification"

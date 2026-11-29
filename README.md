@@ -2,21 +2,20 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Write-ups: Typst](https://img.shields.io/badge/write--ups-Typst-239dad.svg)](math/projective-plane-order-12/paper/main.typ)
-[![Checks: SAT (PySAT)](https://img.shields.io/badge/checks-SAT%20%28PySAT%29-informational.svg)](math/projective-plane-order-12/code)
-[![Formal proofs: none yet](https://img.shields.io/badge/Lean%204-none%20yet-lightgrey.svg)](THEOREMS.md)
+[![Lean 4 + Mathlib: verified](https://img.shields.io/badge/Lean%204%20%2B%20Mathlib-verified%2C%20no%20sorry-brightgreen.svg)](math/projective-plane-order-12/lean/TD812.lean)
+[![Proofs: by hand, no computation](https://img.shields.io/badge/proofs-by%20hand%2C%20no%20computation-blue.svg)](THEOREMS.md)
 
-> **Headline result (2026-11-29).** At most two mutually orthogonal Latin squares of order 12 can share a symmetry of order 11, and no set of six can have a symmetry of order 7. These are new partial results on the existence of a projective plane of order 12, which remains open. [Paper (PDF)](math/projective-plane-order-12/paper/main.pdf)
+> **Headline result (2026-11-29).** If six mutually orthogonal Latin squares of order 12 have a symmetry of prime order p, then p is 2, 3, 5 or 11. For p = 5 and p = 11 the fixed structure is determined exactly. The proof is by hand and is formally verified in Lean 4. The existence of a projective plane of order 12, and even of six such squares, remains open. [Paper (PDF)](math/projective-plane-order-12/paper/main.pdf) · [Lean proof](math/projective-plane-order-12/lean/TD812.lean)
 
-This repository collects work on open mathematical problems. Each problem gets one folder under `math/`, with a research-style write-up, the code and logs behind any computation, and an audit of what has and has not been checked. A result is recorded only once it is actually proved. Partial results on open problems are labelled as such, and the problem itself is never claimed as solved unless it is.
+This repository collects work on open mathematical problems. Each problem gets one folder under `math/`, with a research-style write-up, a Lean formalization of what is proved, and an audit of what has and has not been checked. A result is recorded only once it is proved. Results rest on proofs, not on computer searches. Partial results on open problems are labelled as such, and a problem is never claimed as solved unless it is.
 
 | Repository snapshot | Status |
 |---|---|
 | Problems studied | 1 (projective plane of order 12) |
 | Open problems solved | none |
-| New partial results | 2 (symmetries of order 11 and of order 7) |
+| New partial results | 1 theorem (prime-order symmetries of six MOLS of order 12), with exact fixed structure for orders 5 and 11 |
 | Write-ups | 1 paper, PDF and Typst source |
-| Computer verification | SAT, two independent encodings, 164 solver runs, all logged |
-| Formal verification | none yet (no Lean proof, no DRAT certificates) |
+| Formal verification | Lean 4 + Mathlib, 5 theorems, no `sorry`, standard axioms only |
 
 ## Navigation map
 
@@ -26,45 +25,45 @@ This repository collects work on open mathematical problems. Each problem gets o
 | [JOURNEY.md](JOURNEY.md) | Research log: what was tried, what worked and what failed |
 | [math/projective-plane-order-12/README.md](math/projective-plane-order-12/README.md) | The order-12 plane problem and the results so far |
 | [math/projective-plane-order-12/paper/main.pdf](math/projective-plane-order-12/paper/main.pdf) | The paper (source: [main.typ](math/projective-plane-order-12/paper/main.typ)) |
+| [math/projective-plane-order-12/lean/TD812.lean](math/projective-plane-order-12/lean/TD812.lean) | The Lean 4 formalization of the main theorem |
 | [math/projective-plane-order-12/AUDIT.md](math/projective-plane-order-12/AUDIT.md) | What has been checked, by which method, and what has not |
-| [math/projective-plane-order-12/code/](math/projective-plane-order-12/code) | Search programs and SAT encodings |
-| [math/projective-plane-order-12/logs/](math/projective-plane-order-12/logs) | Output of every solver run |
 
 ## 1. Projective plane of order 12 (`math/projective-plane-order-12/`): OPEN, partial results
 
-Does a projective plane of order 12 exist? This is the `eq_12` variant of [Erdős Problem 723](https://www.erdosproblems.com/723) in [formal-conjectures](https://github.com/google-deepmind/formal-conjectures). Equivalently: are there 11 mutually orthogonal Latin squares (MOLS) of order 12? The best known lower bound is 5 MOLS. The results here concern the intermediate question of 6 MOLS, through the symmetries such a set could have.
+Does a projective plane of order 12 exist? This is the `eq_12` variant of [Erdős Problem 723](https://www.erdosproblems.com/723) in [formal-conjectures](https://github.com/google-deepmind/formal-conjectures). Equivalently: are there 11 mutually orthogonal Latin squares (MOLS) of order 12? The best known lower bound is 5 MOLS. The results here concern the intermediate open question of 6 MOLS, a transversal design TD(8,12), through the symmetries such a set could have.
 
-| Result | Statement | Method | Status |
+| Result | Statement | Proof | Lean |
 |---|---|---|---|
-| Theorem 1 | t MOLS of order 12 with a symmetry of order 11 exist if and only if t ≤ 2 | Reduction to a difference structure over Z₁₁, SAT | Proved, computer-assisted |
-| Proposition 7 | No 6 MOLS of order 12 have a symmetry of order 7 | Counting fixed blocks | Proved by hand |
-| Proposition 8 | A symmetry of order 5 of 6 MOLS(12) reduces to one invariant Latin square and one square orthogonal to its own shifts | Structure of the fixed groups | Proved by hand |
-| Order 5 | Can 6 MOLS of order 12 have a symmetry of order 5? | Exhaustive search over invariant squares | Open, search in progress |
-| Orders 2 and 3 | Can 6 MOLS of order 12 have a symmetry of order 2 or 3? | none yet | Open |
+| Theorem 1 | An automorphism of prime order p of a TD(8,12) has p ∈ {2, 3, 5, 11} | By hand: fixed points counted mod p | ✅ `prime_order` |
+| Theorem 1(1) | For p = 5 it fixes exactly 3 groups, 2 points in each, and 4 blocks | By hand | ✅ `order_five`, `order_five_fixedBlocks` |
+| Theorem 1(2) | For p = 11 it fixes every group, 1 point in each, and 1 block | By hand | ✅ `order_eleven`, `order_eleven_fixedBlocks` |
+| Proposition 7 | Order 11 is equivalent to a quasi-difference structure over Z₁₁ (condition (D)) | By hand | not formalized |
+| Proposition 8 | Order 5 is equivalent to Latin squares L, S with L σ-invariant and S ⊥ L, S^σ, S^σ² | By hand | not formalized |
+| Orders 2, 3, 5, 11 | Can 6 MOLS of order 12 have such a symmetry? | none yet | Open |
 
-## 2. Reproduction
+## 2. Checking the proofs
+
+The Lean file is a standalone Lake project pinned to Lean 4.33.1 and Mathlib commit `0df444a`:
 
 ```sh
-pip install python-sat typst
-cd math/projective-plane-order-12
-python3 code/order11/encoding_a.py 11 5 1,2,3,4,5,6,7        # one of the 164 order-11 cases (UNSAT)
-python3 code/order11/verify.py 11 code/order11/example_two_mols_base_blocks.txt   # the 2 MOLS example
-python3 -c "import typst; typst.compile('paper/main.typ', output='paper/main.pdf')"
+cd math/projective-plane-order-12/lean
+lake exe cache get   # download the compiled Mathlib
+lake build           # checks TD812.lean
 ```
 
-The case lists `code/order11/cases_k*.txt` give every run, and `logs/order11/all_runs.txt` holds the output of all of them.
+To rebuild the PDF: `pip install typst`, then `python3 -c "import typst; typst.compile('math/projective-plane-order-12/paper/main.typ', output='math/projective-plane-order-12/paper/main.pdf')"`.
 
 ## 3. Attribution, citation and license
 
-Research by Clément, carried out with the help of Claude, an AI system by Anthropic. All code and logs are published so that every computation can be rerun.
+Research by Clément, carried out with the help of Claude, an AI system by Anthropic.
 
 ```bibtex
 @misc{clement2026mols12,
   author       = {Clément},
-  title        = {Mutually orthogonal Latin squares of order 12 with an automorphism of order 11},
+  title        = {Automorphisms of prime order of six mutually orthogonal Latin squares of order 12},
   year         = {2026},
   howpublished = {\url{https://github.com/Clemclem2502/math}},
-  note         = {Partial results on the projective plane of order 12}
+  note         = {Partial results on the projective plane of order 12, formally verified in Lean 4}
 }
 ```
 

@@ -1,42 +1,36 @@
 # Theorems
 
-Every result in this repository, with its exact statement, how it is proved, and where the proof lives. Status labels: **proved by hand**, **computer-assisted** (proved, relying on a computation that is published and logged but not formally certified), **open**.
+Every result in this repository, with its exact statement, how it is proved, and where. Status labels: **proved by hand and formally verified** (Lean 4 + Mathlib), **proved by hand** (not formalized), **open**. No result here depends on a computer search.
 
 ## Projective plane of order 12
 
-Notation. A TD(k,n) is a transversal design, equivalent to k − 2 MOLS of order n. A projective plane of order 12 is a TD(13,12) with extra structure, and six MOLS of order 12 are a TD(8,12). Write σ = (0 1 2 3 4)(5 6 7 8 9), fixing 10 and 11.
+Notation. A TD(k,n) is a transversal design: kn points in k groups of size n, and blocks meeting every group once, such that two points in different groups lie in exactly one block. It is equivalent to k − 2 MOLS of order n. Six MOLS of order 12 are a TD(8,12), and a projective plane of order 12 gives a TD(13,12). An automorphism is a permutation of the points that maps blocks to blocks and groups to groups. Write σ = (0 1 2 3 4)(5 6 7 8 9), fixing 10 and 11.
 
-### Theorem 1 (computer-assisted)
+### Theorem 1 (proved by hand and formally verified)
 
-A set of t mutually orthogonal Latin squares of order 12 whose transversal design TD(t+2,12) admits an automorphism of order 11 exists if and only if t ≤ 2. In particular no five or six MOLS of order 12 admit such an automorphism.
+Let g be an automorphism of prime order p of a TD(8,12). Then p ∈ {2, 3, 5, 11}. Moreover:
 
-- Proof: reduction to a quasi-difference structure over Z₁₁ (Proposition 5, Lemma 6), then 164 SAT runs with two independent encodings, all unsatisfiable for t ≥ 3. An explicit example shows t = 2.
-- Where: [paper](math/projective-plane-order-12/paper/main.pdf) §3–4, [code/order11](math/projective-plane-order-12/code/order11), [logs/order11](math/projective-plane-order-12/logs/order11).
+1. if p = 5, then g fixes exactly three groups, exactly two points in each of them, and exactly four blocks;
+2. if p = 11, then g fixes every group, exactly one point in each group, and exactly one block.
 
-### Corollary 4 (proved by hand)
-
-Let g be an automorphism of prime order p of a TD(k,12), k ≥ 3. (1) If p = 11 and k ≤ 10, then g fixes every group and exactly one point in each. (2) If k = 8 and g fixes every group, then p ∈ {2, 3, 11}. (3) If k = 8, then p ∈ {2, 3, 5, 7, 11}, and if p ∈ {5, 7} then g moves some group.
-
-- Proof: fixed-point counting and the sub-design bound n ≥ (k − 1)m (Lemmas 2 and 3). Paper §2.
+- Proof: count fixed groups, fixed points and fixed blocks modulo p, then bound them with two incidence counts (Lemmas 4 and 5 of the paper: one through a moved point, one through a moved group) and Lemma 6 (fixed blocks = f_i · f_j for two fixed groups). Paper §2–3.
+- Lean: [`lean/TD812.lean`](math/projective-plane-order-12/lean/TD812.lean), theorems `TDAut.prime_order`, `TDAut.order_five`, `TDAut.order_five_fixedBlocks`, `TDAut.order_eleven`, `TDAut.order_eleven_fixedBlocks`. No `sorry`; axioms `propext`, `Classical.choice`, `Quot.sound` only.
 
 ### Proposition 7 (proved by hand)
 
-No TD(8,12) admits an automorphism of order 7.
+Let g be an automorphism of order 11 of a TD(8,12), and label each group Z₁₁ ∪ {∞} so that g acts as x ↦ x + 1. The blocks are the all-∞ block and the orbits of 13 base blocks: five with all coordinates finite, and one with ∞ exactly in coordinate i for each i. For every pair of coordinates i ≠ j, the 11 base blocks finite in both have pairwise distinct differences x_j − x_i (condition (D)). Conversely, every such array gives a TD(8,12) with an automorphism of order 11.
 
-- Proof: such an automorphism permutes seven groups cyclically and fixes at least 25 blocks, while at most 12 blocks can be fixed. Paper §5.
+- Proof: paper §4.1.
 
 ### Proposition 8 (proved by hand)
 
-An automorphism of order 5 of a TD(8,12) permutes five groups cyclically and fixes three, acting on each fixed group as σ. The design is then equivalent to a Latin square L of order 12 with L(σu, σv) = σL(u,v), together with a Latin square S such that L, S, S^σ, …, S^σ⁴ are mutually orthogonal, where S^σⁱ(u,v) = S(σ⁻ⁱu, σ⁻ⁱv).
+A TD(8,12) with an automorphism of order 5 exists if and only if there are Latin squares L and S of order 12 with L(σu, σv) = σL(u,v) for all u, v, and S orthogonal to L, to S^σ and to S^σ², where S^σ(u,v) = S(σ⁻¹u, σ⁻¹v).
 
-- Proof: paper §5.
-
-### Consequence
-
-Every automorphism of prime order of six MOLS of order 12 has order 2, 3 or 5 (Corollary 4, Theorem 1, Proposition 7).
+- Proof: paper §4.2.
 
 ### Open
 
-- Order 5: does the configuration of Proposition 8 exist? Search in progress.
+- Order 11: can condition (D) be satisfied?
+- Order 5: do the squares L and S of Proposition 8 exist?
 - Orders 2 and 3.
-- The existence of a projective plane of order 12 itself.
+- The existence of six MOLS of order 12, and of a projective plane of order 12.
